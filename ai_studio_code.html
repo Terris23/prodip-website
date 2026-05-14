@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProDip | Industrial Chemical Dip Cleaning Services</title>
+    <meta name="description" content="Expert industrial dip cleaning services for machinery, automotive parts, and equipment. Cost-effective, fast turnaround, and ISO-compliant chemical dip cleaning.">
+    <meta name="keywords" content="dip cleaning services, industrial parts cleaning, chemical dip cleaning, degreasing, rust removal">
+    
+    <!-- FAQ Schema Markup for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [{
+        "@type": "Question",
+        "name": "What is industrial chemical dip cleaning?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It is a process where industrial parts and machinery are submerged in specialized chemical solutions to remove heavy grease, rust, carbon build-up, and old paint, restoring them to a like-new condition."
+        }
+      },{
+        "@type": "Question",
+        "name": "How long does the dip cleaning process take?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Depending on the level of contamination and the size of the parts, turnaround times typically range from 24 to 72 hours. We also offer emergency expedited services."
+        }
+      }]
+    }
+    </script>
+    
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Top Bar: Urgency & Contact -->
+    <div class="top-bar">
+        <div class="container flex-between">
+            <span><i class="fas fa-clock"></i> 24/7 Emergency Services Available</span>
+            <div class="top-contact">
+                <a href="tel:+15550198"><i class="fas fa-phone-alt"></i> (555) 123-0198</a>
+                <a href="https://wa.me/15551230198" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Navigation -->
+    <header class="header" id="header">
+        <div class="container flex-between align-center">
+            <a href="#home" class="logo">Pro<span>Dip.</span></a>
+            <nav class="nav-links" id="nav-links">
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#about">About</a>
+                <a href="#industries">Industries</a>
+                <a href="#process">Process</a>
+                <a href="#testimonials">Case Studies</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button class="btn btn-primary" onclick="toggleModal('quote-modal')">Get a Free Quote</button>
+            <button class="mobile-menu-toggle" onclick="toggleMenu()"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT CONTAINER (SPA Views) -->
+    <main id="main-content">
+        
+        <!-- 1. HOME PAGE -->
+        <section id="home" class="view-page active">
+            <div class="hero">
+                <div class="container hero-content">
+                    <h1>Restore Critical Industrial Parts to Peak Performance.</h1>
+                    <p>Professional chemical dip cleaning services for manufacturing, automotive, and heavy machinery. Reduce downtime, save replacement costs, and ensure safety compliance.</p>
+                    <div class="hero-ctas">
+                        <button class="btn btn-primary btn-large" onclick="toggleModal('quote-modal')">Request Free Estimate</button>
+                        <a href="tel:+15550198" class="btn btn-secondary btn-large"><i class="fas fa-phone"></i> Call (555) 123-0198</a>
+                    </div>
+                    <div class="trust-signals">
+                        <span><i class="fas fa-check-circle"></i> ISO 9001 Certified</span>
+                        <span><i class="fas fa-check-circle"></i> 15+ Years Experience</span>
+                        <span><i class="fas fa-check-circle"></i> Fast Turnaround</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Lead Capture Banner -->
+            <div class="bg-dark text-white py-4 text-center">
+                <h2>Don't replace expensive parts. Restore them.</h2>
+                <p>Upload a photo of your parts today for an instant quote.</p>
+                <a href="#contact" class="btn btn-primary mt-2">Get Started</a>
+            </div>
+        </section>
+
+        <!-- 2. SERVICES PAGE -->
+        <section id="services" class="view-page py-5">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>Our Dip Cleaning Services</h2>
+                    <p>Comprehensive industrial parts cleaning solutions tailored to your specific contaminants.</p>
+                </div>
+                <div class="grid-3">
+                    <div class="card service-card">
+                        <i class="fas fa-cogs icon-large"></i>
+                        <h3>Engine & Heavy Part Degreasing</h3>
+                        <p>Deep-penetrating chemical baths that strip away years of baked-on carbon, grease, and oil without damaging the base metal.</p>
+                    </div>
+                    <div class="card service-card">
+                        <i class="fas fa-biohazard icon-large"></i>
+                        <h3>Rust & Scale Removal</h3>
+                        <p>Safe, acidic dip solutions designed to eradicate oxidation and scale build-up, restoring parts to their original tolerances.</p>
+                    </div>
+                    <div class="card service-card">
+                        <i class="fas fa-spray-can icon-large"></i>
+                        <h3>Paint & Coating Stripping</h3>
+                        <p>Complete removal of industrial paints, powder coats, and varnishes. Perfect for parts undergoing remanufacturing.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. ABOUT US PAGE -->
+        <section id="about" class="view-page py-5 bg-light">
+            <div class="container grid-2 align-center">
+                <div>
+                    <h2>The Trusted Authority in Industrial Cleaning</h2>
+                    <p>For over 15 years, ProDip has been the backbone for manufacturers and engineers who cannot afford extended downtime. Our state-of-the-art chemical dip facility is designed to handle everything from small intricate engine components to massive industrial heat exchangers.</p>
+                    <ul class="benefit-list mt-2">
+                        <li><i class="fas fa-check text-accent"></i> Highly trained & certified technicians</li>
+                        <li><i class="fas fa-check text-accent"></i> Eco-compliant waste disposal protocols</li>
+                        <li><i class="fas fa-check text-accent"></i> Capacity for high-volume batch processing</li>
+                    </ul>
+                </div>
+                <div class="image-placeholder bg-dark flex-center text-white">
+                    [Image: Facility / Team Working]
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. INDUSTRIES SERVED -->
+        <section id="industries" class="view-page py-5">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>Industries We Serve</h2>
+                    <p>Specialized cleaning parameters for strict industry standards.</p>
+                </div>
+                <div class="grid-4 text-center">
+                    <div class="industry-box">
+                        <i class="fas fa-car"></i>
+                        <h4>Automotive Rebuilders</h4>
+                    </div>
+                    <div class="industry-box">
+                        <i class="fas fa-industry"></i>
+                        <h4>Manufacturing Plants</h4>
+                    </div>
+                    <div class="industry-box">
+                        <i class="fas fa-plane"></i>
+                        <h4>Aerospace & Aviation</h4>
+                    </div>
+                    <div class="industry-box">
+                        <i class="fas fa-tools"></i>
+                        <h4>Heavy Equipment</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. PROCESS PAGE -->
+        <section id="process" class="view-page py-5 bg-light">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>How Our Dip Cleaning Works</h2>
+                    <p>A proven 5-step process guaranteeing absolute cleanliness and metal integrity.</p>
+                </div>
+                <div class="process-timeline">
+                    <div class="process-step">
+                        <div class="step-num">1</div>
+                        <h3>Assessment & Intake</h3>
+                        <p>We analyze the component material and contaminant type to select the exact chemical formulation required.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-num">2</div>
+                        <h3>Pre-Wash</h3>
+                        <p>Removal of loose debris and surface-level oils to maximize the efficiency of the main dip tank.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-num">3</div>
+                        <h3>Chemical Submersion</h3>
+                        <p>Parts are lowered into heated chemical vats. Time and temperature are strictly monitored to break down bonds of rust/grease.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-num">4</div>
+                        <h3>Neutralization & Rinse</h3>
+                        <p>High-pressure hot water rinsing and chemical neutralization to stop the active agents and protect the raw metal.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-num">5</div>
+                        <h3>QA & Rust Inhibitor</h3>
+                        <p>Rigorous quality inspection followed by an application of a flash-rust inhibitor to protect parts during transit.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. TESTIMONIALS / CASE STUDIES -->
+        <section id="testimonials" class="view-page py-5">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>Proven Results. Real Savings.</h2>
+                </div>
+                
+                <!-- Before/After Component -->
+                <div class="before-after-container mb-4">
+                    <div class="ba-text text-center mb-2">
+                        <h3>Case Study: Industrial Gearbox Housing</h3>
+                        <p>Saved client $12,000 in replacement costs. Turnaround: 48 hours.</p>
+                    </div>
+                    <div class="ba-slider">
+                        <!-- Simulated for code - replace src with real images -->
+                        <div class="ba-image after">
+                            <div class="ba-label">AFTER</div>
+                        </div>
+                        <div class="ba-image before" id="ba-before">
+                            <div class="ba-label">BEFORE</div>
+                        </div>
+                        <input type="range" min="1" max="100" value="50" class="ba-slider-input" id="ba-slider-input">
+                    </div>
+                </div>
+
+                <div class="grid-2">
+                    <div class="testimonial-card">
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p>"ProDip completely revitalized our assembly line robotic arms. The carbon build-up was intense, but they came back looking factory-new. Highly recommend their chemical dip services."</p>
+                        <strong>- Marcus T., Plant Manager, Apex Manufacturing</strong>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p>"Fast, professional, and reliable. We send all our heavy diesel engine blocks to them for degreasing and rust removal before rebuilding."</p>
+                        <strong>- Sarah L., Owner, Superior Auto Works</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. FAQ PAGE -->
+        <section id="faq" class="view-page py-5 bg-light">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2>Frequently Asked Questions</h2>
+                </div>
+                <div class="faq-accordion">
+                    <div class="faq-item">
+                        <button class="faq-btn">What metals are safe for chemical dip cleaning? <i class="fas fa-chevron-down"></i></button>
+                        <div class="faq-content"><p>We have specialized solutions for almost all metals. Steel, iron, and titanium are placed in highly alkaline or acidic baths, while sensitive metals like aluminum and brass get specifically formulated, non-caustic treatments to prevent pitting.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-btn">Do you offer pick-up and delivery? <i class="fas fa-chevron-down"></i></button>
+                        <div class="faq-content"><p>Yes, for commercial clients within a 100-mile radius, we offer logistics support for heavy machinery and bulk part pallets.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-btn">How do I get an accurate quote? <i class="fas fa-chevron-down"></i></button>
+                        <div class="faq-content"><p>Simply fill out our contact form with the dimensions of your parts and attach a photo. Our engineers will provide a quote within 2 hours during business days.</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. CONTACT / GET A QUOTE PAGE -->
+        <section id="contact" class="view-page py-5">
+            <div class="container grid-2">
+                <div>
+                    <h2>Ready to restore your parts?</h2>
+                    <p class="mb-2">Fill out the form below, and our industrial cleaning experts will get back to you with a free, no-obligation quote.</p>
+                    
+                    <div class="contact-info mt-3">
+                        <p><i class="fas fa-map-marker-alt text-accent"></i> 100 Industrial Parkway, Tech District</p>
+                        <p><i class="fas fa-phone-alt text-accent"></i> (555) 123-0198</p>
+                        <p><i class="fas fa-envelope text-accent"></i> quotes@prodipcleaning.com</p>
+                    </div>
+                </div>
+                
+                <div class="card form-card">
+                    <form id="contact-form" onsubmit="handleFormSubmit(event)">
+                        <div class="form-group">
+                            <label>Full Name *</label>
+                            <input type="text" required id="name" placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label>Company Name</label>
+                            <input type="text" id="company" placeholder="Your Company">
+                        </div>
+                        <div class="grid-2 gap-1">
+                            <div class="form-group">
+                                <label>Email *</label>
+                                <input type="email" required id="email" placeholder="john@company.com">
+                            </div>
+                            <div class="form-group">
+                                <label>Phone *</label>
+                                <input type="tel" required id="phone" placeholder="(555) 000-0000">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Service Required</label>
+                            <select id="service-type">
+                                <option value="degreasing">Heavy Degreasing</option>
+                                <option value="rust">Rust/Scale Removal</option>
+                                <option value="paint">Paint Stripping</option>
+                                <option value="other">Other / Not Sure</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Project Details / Dimensions</label>
+                            <textarea rows="4" required id="message" placeholder="Describe the parts and contamination..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Submit Request</button>
+                        <div id="form-status" class="mt-1 text-center" style="display:none; color: green; font-weight: bold;">Message Sent! We will contact you shortly.</div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-dark text-white py-4 text-center">
+        <div class="container">
+            <h2>ProDip Cleaning Services</h2>
+            <p>Your partner in industrial maintenance and restoration.</p>
+            <div class="mt-2">
+                <a href="#home" class="text-white mx-1">Home</a> | 
+                <a href="#services" class="text-white mx-1">Services</a> | 
+                <a href="#contact" class="text-white mx-1">Contact</a>
+            </div>
+            <p class="mt-2 text-sm text-gray">&copy; 2026 ProDip Industrial Services. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Global Quote Modal (Lead Capture) -->
+    <div id="quote-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="toggleModal('quote-modal')">&times;</span>
+            <h2>Get a Fast Quote</h2>
+            <p>Provide your details and we'll reply within 2 hours.</p>
+            <form onsubmit="handleFormSubmit(event)" class="mt-2">
+                <div class="form-group">
+                    <input type="text" required placeholder="Name">
+                </div>
+                <div class="form-group">
+                    <input type="tel" required placeholder="Phone Number">
+                </div>
+                <div class="form-group">
+                    <input type="email" required placeholder="Email Address">
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Request Quote Now</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Sticky Floating WhatsApp Button -->
+    <a href="https://wa.me/15551230198" target="_blank" class="floating-whatsapp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
